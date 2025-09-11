@@ -1,4 +1,3 @@
-import React from 'react'
 
 export function ProgressBar({ value, color, completed }: { value: number; color: string; completed?: boolean }) {
   return (

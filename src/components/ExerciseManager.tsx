@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Plus, Trash2, Save, Pencil } from 'lucide-react'
 import type { Exercise } from '../types'
 import { format } from 'date-fns'

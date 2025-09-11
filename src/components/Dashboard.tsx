@@ -1,4 +1,3 @@
-import React from 'react'
 import { CheckCircle2, Circle } from 'lucide-react'
 import { differenceInCalendarDays, format } from 'date-fns'
 import { ProgressBar } from './ProgressBar'
